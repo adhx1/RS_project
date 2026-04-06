@@ -16,11 +16,11 @@ export const PaymentTable = ({ data, onEdit, onDelete }) => (
           <tr key={p.id}>
             <td>{p.job_name}</td>
 
-            <td className="amount">AED{p.total_amount}</td>
+            <td className="amount">AED {p.total_amount}</td>
 
-            <td className="paid">AED{p.amount}</td>
+            <td className="paid">AED {p.amount}</td>
 
-            <td className="balance">AED{p.balance ?? 0}</td>
+            <td className="balance">AED {p.balance ?? 0}</td>
 
             <td>{p.payment_mode}</td>
 
